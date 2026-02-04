@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Valentine's Day ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      color: white;
+      text-align: center;
+    }
+
+    .container {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-weight: 300;
+      margin-bottom: 25px;
+    }
+
+    .heart {
+      font-size: 4rem;
+      animation: beat 1s infinite;
+    }
+
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+
+    .message {
+      max-width: 650px;
+      font-size: 1.2rem;
+      line-height: 1.6;
+      background: rgba(255, 255, 255, 0.15);
+      padding: 22px;
+      border-radius: 20px;
+      margin: 12px 0;
+      backdrop-filter: blur(5px);
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px 25px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 25px;
+      background: white;
+      color: #ff4d6d;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #ffe3ec;
+      transform: scale(1.05);
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="heart">❤️</div>
+    <h1>Happy Valentine's Day</h1>
+    <h2>To the one who owns my heart</h2>
+
+    <div class="message">
+      Let’s see how well you know our love 💕
+    </div>
+
+    <div class="message">
+      <p><strong>1. Where did we first talk properly?</strong></p>
+      <p>A) Online 💬 &nbsp; B) College 🏫 &nbsp; C) Office 🏢 &nbsp; D) Destiny 😌</p>
+    </div>
+
+    <div class="message">
+      <p><strong>2. What is my favorite thing about you?</strong></p>
+      <p>A) Smile 😊 &nbsp; B) Care 💖 &nbsp; C) Attitude 😎 &nbsp; D) Everything 😍</p>
+    </div>
+
+    <div class="message">
+      <p><strong>3. When am I the happiest?</strong></p>
+      <p>A) Talking to you 📞 &nbsp; B) Seeing you 👀 &nbsp; C) Your smile 😊 &nbsp; D) All ❤️</p>
+    </div>
+
+    <div class="message">
+      <p style="font-size:1.4rem;"><strong>One last question… 💍</strong></p>
+      <p style="font-size:1.2rem;">Will you be mine today, tomorrow, and forever?</p>
+
+      <button onclick="yesProposal()">YES 💖</button>
+      <button onclick="noProposal()" style="margin-left:10px;">NO 🙈</button>
+    </div>
+
+    <footer>
+      Made with ❤️ just for you
+    </footer>
+  </div>
+
+  <script>
+    function yesProposal() {
+      document.body.innerHTML = `
+        <div style="min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;
+        background:linear-gradient(135deg,#ff758c,#ff7eb3);color:white;font-family:'Segoe UI',sans-serif;
+        text-align:center;padding:20px;">
+          <h1 style="font-size:3rem;">YES! 💍❤️</h1>
+          <p style="font-size:1.5rem;max-width:600px;">
+            You just made me the happiest person alive.<br>
+            This is our forever. 🌹
+          </p>
+          <div style="font-size:4rem;margin-top:20px;">🥰💖💫</div>
+        </div>`;
+    }
+
+    function noProposal() {
+      alert("Nice try 😄 There is only one correct answer 💕");
+    }
+  </script>
+</body>
+</html>
